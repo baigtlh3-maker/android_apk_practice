@@ -1,0 +1,26 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android)
+SHA1-Digest-Manifest: /21gHcktkQrmwRlBWW05opH3ZM4=
+X-Android-APK-Signed: 2, 3
+
+Name: AndroidManifest.xml
+SHA1-Digest: Ni8Qun9eYWATFb73OdoTlfGSHNA=
+
+Name: res/drawable-en/monetization_ads_instream_internal_click_button.
+ xml
+SHA1-Digest: y35CdzbZo/WumHNG+GLGq1F1bgE=
+
+Name: res/drawable-en/monetization_ads_instream_internal_skip_focused.
+ xml
+SHA1-Digest: DwUXVJh1HWqqS1pQfvxqw5ZSwhc=
+
+Name: res/drawable-en/monetization_ads_instream_internal_skip_unfocuse
+ d.xml
+SHA1-Digest: hkXdouvJTV6WvPxUPUSUMUfN2rM=
+
+Name: resources.arsc
+SHA1-Digest: yNnqmOglxB0ZckZiE4TuWjSlKoc=
+
+Name: stamp-cert-sha256
+SHA1-Digest: Bs40BvDZ1xrbgQrPTD2x5w/NfHQ=
+

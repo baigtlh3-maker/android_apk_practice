@@ -1,0 +1,24 @@
+!!brut.androlib.meta.MetaInfo
+apkFileName: config.mdpi.apk
+compressionType: false
+doNotCompress:
+- resources.arsc
+- png
+- webp
+isFrameworkApk: false
+packageInfo:
+  forcedPackageId: '127'
+  renameManifestPackage: null
+sdkInfo: null
+sharedLibrary: false
+sparseResources: false
+unknownFiles:
+  stamp-cert-sha256: '8'
+usesFramework:
+  ids:
+  - 1
+  tag: null
+version: 2.7.0-dirty
+versionInfo:
+  versionCode: '65'
+  versionName: null

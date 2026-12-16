@@ -1,0 +1,23 @@
+Manifest-Version: 1.0
+
+Name: AndroidManifest.xml
+SHA1-Digest: iRQPeh02XuNgkr/Cu3NirtDBweg=
+
+Name: res/drawable-en/monetization_ads_instream_internal_click_button.
+ xml
+SHA1-Digest: chZjyEO+EjtWh5TMIttvuEQw49w=
+
+Name: res/drawable-en/monetization_ads_instream_internal_skip_focused.
+ xml
+SHA1-Digest: YLHcRx16/8hBaOzPMq4+quj1X+0=
+
+Name: res/drawable-en/monetization_ads_instream_internal_skip_unfocuse
+ d.xml
+SHA1-Digest: BCT25jr2JDPoqJ1GcB6y2QNq5PE=
+
+Name: resources.arsc
+SHA1-Digest: FUg+FAATYhsxuFRFei+s+oDhm8k=
+
+Name: stamp-cert-sha256
+SHA1-Digest: 5vTkm69vqAbusD/fho7oWwc7j+I=
+

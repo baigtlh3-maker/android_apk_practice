@@ -1,0 +1,20 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android)
+SHA1-Digest-Manifest: 9eI4qhOppYw7JWHw8bm3rb5H9QA=
+X-Android-APK-Signed: 2, 3
+
+Name: AndroidManifest.xml
+SHA1-Digest: I//BbJkX7bOl1c2JpbqT1dqMV/Q=
+
+Name: lib/arm64-v8a/libMonkeyMart.so
+SHA1-Digest: QFMfrPsw8tkqL4GVpX6svQftbvw=
+
+Name: lib/arm64-v8a/libunitycoherencenative.so
+SHA1-Digest: bRUSo7tmFWlR7p/ui2R0jzk8aBU=
+
+Name: lib/arm64-v8a/libvkquality.so
+SHA1-Digest: o1BhZUnXPNlZ1+jaeoI/EBVLPCY=
+
+Name: stamp-cert-sha256
+SHA1-Digest: Bs40BvDZ1xrbgQrPTD2x5w/NfHQ=
+
