@@ -1,8 +1,0 @@
-.class public interface abstract Lyads/q1;
-.super Ljava/lang/Object;
-.source "SourceFile"
-
-
-# virtual methods
-.method public abstract onReturnedToApplication()V
-.end method
