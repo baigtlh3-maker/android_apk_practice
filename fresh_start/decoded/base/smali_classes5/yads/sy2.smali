@@ -1,0 +1,166 @@
+.class public abstract Lyads/sy2;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# direct methods
+.method public static a(Lorg/json/JSONArray;I)Lorg/json/JSONArray;
+    .locals 6
+
+    .line 40
+    new-instance v0, Lorg/json/JSONArray;
+
+    invoke-direct {v0}, Lorg/json/JSONArray;-><init>()V
+
+    .line 64
+    invoke-virtual {p0}, Lorg/json/JSONArray;->length()I
+
+    move-result v1
+
+    const/4 v2, 0x0
+
+    :goto_0
+    if-ge v2, v1, :cond_4
+
+    .line 66
+    invoke-virtual {p0, v2}, Lorg/json/JSONArray;->opt(I)Ljava/lang/Object;
+
+    move-result-object v3
+
+    .line 67
+    instance-of v4, v3, Lorg/json/JSONObject;
+
+    const-string v5, "..."
+
+    if-eqz v4, :cond_0
+
+    if-eqz p1, :cond_1
+
+    check-cast v3, Lorg/json/JSONObject;
+
+    add-int/lit8 v4, p1, -0x1
+
+    invoke-static {v3, v4}, Lyads/sy2;->a(Lorg/json/JSONObject;I)Lorg/json/JSONObject;
+
+    move-result-object v3
+
+    goto :goto_1
+
+    .line 68
+    :cond_0
+    instance-of v4, v3, Lorg/json/JSONArray;
+
+    if-eqz v4, :cond_3
+
+    if-nez p1, :cond_2
+
+    :cond_1
+    move-object v3, v5
+
+    goto :goto_1
+
+    :cond_2
+    check-cast v3, Lorg/json/JSONArray;
+
+    add-int/lit8 v4, p1, -0x1
+
+    invoke-static {v3, v4}, Lyads/sy2;->a(Lorg/json/JSONArray;I)Lorg/json/JSONArray;
+
+    move-result-object v3
+
+    .line 71
+    :cond_3
+    :goto_1
+    invoke-virtual {v0, v3}, Lorg/json/JSONArray;->put(Ljava/lang/Object;)Lorg/json/JSONArray;
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_0
+
+    :cond_4
+    return-object v0
+.end method
+
+.method public static a(Lorg/json/JSONObject;I)Lorg/json/JSONObject;
+    .locals 6
+
+    .line 1
+    new-instance v0, Lorg/json/JSONObject;
+
+    invoke-direct {v0}, Lorg/json/JSONObject;-><init>()V
+
+    .line 32
+    invoke-virtual {p0}, Lorg/json/JSONObject;->keys()Ljava/util/Iterator;
+
+    move-result-object v1
+
+    .line 33
+    :goto_0
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_4
+
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/lang/String;
+
+    .line 34
+    invoke-virtual {p0, v2}, Lorg/json/JSONObject;->opt(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v3
+
+    .line 35
+    instance-of v4, v3, Lorg/json/JSONObject;
+
+    const-string v5, "..."
+
+    if-eqz v4, :cond_0
+
+    if-eqz p1, :cond_1
+
+    check-cast v3, Lorg/json/JSONObject;
+
+    add-int/lit8 v4, p1, -0x1
+
+    invoke-static {v3, v4}, Lyads/sy2;->a(Lorg/json/JSONObject;I)Lorg/json/JSONObject;
+
+    move-result-object v3
+
+    goto :goto_1
+
+    .line 36
+    :cond_0
+    instance-of v4, v3, Lorg/json/JSONArray;
+
+    if-eqz v4, :cond_3
+
+    if-nez p1, :cond_2
+
+    :cond_1
+    move-object v3, v5
+
+    goto :goto_1
+
+    :cond_2
+    check-cast v3, Lorg/json/JSONArray;
+
+    add-int/lit8 v4, p1, -0x1
+
+    invoke-static {v3, v4}, Lyads/sy2;->a(Lorg/json/JSONArray;I)Lorg/json/JSONArray;
+
+    move-result-object v3
+
+    .line 39
+    :cond_3
+    :goto_1
+    invoke-virtual {v0, v2, v3}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
+
+    goto :goto_0
+
+    :cond_4
+    return-object v0
+.end method

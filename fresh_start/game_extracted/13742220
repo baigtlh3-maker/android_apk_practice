@@ -1,0 +1,264 @@
+{
+"skeleton": {
+	"hash": "4sCyfFqJrZM",
+	"spine": "4.2.36",
+	"x": -29,
+	"y": -28,
+	"width": 58,
+	"height": 56,
+	"images": "./images/",
+	"audio": "D:/work/monkey_mart/Spine"
+},
+"bones": [
+	{ "name": "root" },
+	{ "name": "effect", "parent": "root", "color": "ff0000ff", "icon": "fire" }
+],
+"slots": [
+	{ "name": "effect", "bone": "effect", "attachment": "aura_boost1" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect": {
+				"aura_boost1": { "color": "ffff00ff", "width": 58, "height": 56 },
+				"aura_boost2": { "color": "ffff00ff", "width": 58, "height": 56 },
+				"aura_boost3": { "color": "ffff00ff", "width": 58, "height": 56 },
+				"aura_boost4": { "color": "ffff00ff", "width": 58, "height": 56 },
+				"aura_boost5": { "color": "ffff00ff", "width": 58, "height": 56 },
+				"aura_boost6": { "color": "ffff00ff", "width": 58, "height": 56 },
+				"aura_boost7": { "color": "ffff00ff", "width": 58, "height": 56 },
+				"aura_boost8": { "color": "ffff00ff", "width": 58, "height": 56 },
+				"aura_boost9": { "color": "ffff00ff", "width": 58, "height": 56 },
+				"aura_boost10": { "color": "ffff00ff", "width": 58, "height": 56 },
+				"aura_boost11": { "color": "ffff00ff", "width": 58, "height": 56 },
+				"aura_boost12": { "color": "ffff00ff", "width": 58, "height": 56 },
+				"aura_boost13": { "color": "ffff00ff", "width": 58, "height": 56 },
+				"aura_boost14": { "color": "ffff00ff", "width": 58, "height": 56 },
+				"aura_boost15": { "color": "ffff00ff", "width": 58, "height": 56 },
+				"aura_boost16": { "color": "ffff00ff", "width": 58, "height": 56 },
+				"aura_boost17": { "color": "ffff00ff", "width": 58, "height": 56 },
+				"aura_boost18": { "color": "ffff00ff", "width": 58, "height": 56 },
+				"aura_boost19": { "color": "ffff00ff", "width": 58, "height": 56 },
+				"aura_boost20": { "color": "ffff00ff", "width": 58, "height": 56 },
+				"aura_boost21": { "color": "ffff00ff", "width": 58, "height": 56 },
+				"aura_boost22": { "color": "ffff00ff", "width": 58, "height": 56 },
+				"aura_boost23": { "color": "ffff00ff", "width": 58, "height": 56 },
+				"aura_boost24": { "color": "ffff00ff", "width": 58, "height": 56 },
+				"aura_boost25": { "path": "aura_boost1", "color": "33ff33ff", "width": 58, "height": 56 },
+				"aura_boost26": { "path": "aura_boost2", "color": "33ff33ff", "width": 58, "height": 56 },
+				"aura_boost27": { "path": "aura_boost3", "color": "33ff33ff", "width": 58, "height": 56 },
+				"aura_boost28": { "path": "aura_boost4", "color": "33ff33ff", "width": 58, "height": 56 },
+				"aura_boost29": { "path": "aura_boost5", "color": "33ff33ff", "width": 58, "height": 56 },
+				"aura_boost30": { "path": "aura_boost6", "color": "33ff33ff", "width": 58, "height": 56 },
+				"aura_boost31": { "path": "aura_boost7", "color": "33ff33ff", "width": 58, "height": 56 },
+				"aura_boost32": { "path": "aura_boost8", "color": "33ff33ff", "width": 58, "height": 56 },
+				"aura_boost33": { "path": "aura_boost9", "color": "33ff33ff", "width": 58, "height": 56 },
+				"aura_boost34": { "path": "aura_boost10", "color": "33ff33ff", "width": 58, "height": 56 },
+				"aura_boost35": { "path": "aura_boost11", "color": "33ff33ff", "width": 58, "height": 56 },
+				"aura_boost36": { "path": "aura_boost12", "color": "33ff33ff", "width": 58, "height": 56 },
+				"aura_boost37": { "path": "aura_boost13", "color": "33ff33ff", "width": 58, "height": 56 },
+				"aura_boost38": { "path": "aura_boost14", "color": "33ff33ff", "width": 58, "height": 56 },
+				"aura_boost39": { "path": "aura_boost15", "color": "33ff33ff", "width": 58, "height": 56 },
+				"aura_boost40": { "path": "aura_boost16", "color": "33ff33ff", "width": 58, "height": 56 },
+				"aura_boost41": { "path": "aura_boost17", "color": "33ff33ff", "width": 58, "height": 56 },
+				"aura_boost42": { "path": "aura_boost18", "color": "33ff33ff", "width": 58, "height": 56 },
+				"aura_boost43": { "path": "aura_boost19", "color": "33ff33ff", "width": 58, "height": 56 },
+				"aura_boost44": { "path": "aura_boost20", "color": "33ff33ff", "width": 58, "height": 56 },
+				"aura_boost45": { "path": "aura_boost21", "color": "33ff33ff", "width": 58, "height": 56 },
+				"aura_boost46": { "path": "aura_boost22", "color": "33ff33ff", "width": 58, "height": 56 },
+				"aura_boost47": { "path": "aura_boost23", "color": "33ff33ff", "width": 58, "height": 56 },
+				"aura_boost48": { "path": "aura_boost24", "color": "33ff33ff", "width": 58, "height": 56 },
+				"aura_boost49": { "path": "aura_boost1", "color": "00ffffff", "width": 58, "height": 56 },
+				"aura_boost50": { "path": "aura_boost2", "color": "00ffffff", "width": 58, "height": 56 },
+				"aura_boost51": { "path": "aura_boost3", "color": "00ffffff", "width": 58, "height": 56 },
+				"aura_boost52": { "path": "aura_boost4", "color": "00ffffff", "width": 58, "height": 56 },
+				"aura_boost53": { "path": "aura_boost5", "color": "00ffffff", "width": 58, "height": 56 },
+				"aura_boost54": { "path": "aura_boost6", "color": "00ffffff", "width": 58, "height": 56 },
+				"aura_boost55": { "path": "aura_boost7", "color": "00ffffff", "width": 58, "height": 56 },
+				"aura_boost56": { "path": "aura_boost8", "color": "00ffffff", "width": 58, "height": 56 },
+				"aura_boost57": { "path": "aura_boost9", "color": "00ffffff", "width": 58, "height": 56 },
+				"aura_boost58": { "path": "aura_boost10", "color": "00ffffff", "width": 58, "height": 56 },
+				"aura_boost59": { "path": "aura_boost11", "color": "00ffffff", "width": 58, "height": 56 },
+				"aura_boost60": { "path": "aura_boost12", "color": "00ffffff", "width": 58, "height": 56 },
+				"aura_boost61": { "path": "aura_boost13", "color": "00ffffff", "width": 58, "height": 56 },
+				"aura_boost62": { "path": "aura_boost14", "color": "00ffffff", "width": 58, "height": 56 },
+				"aura_boost63": { "path": "aura_boost15", "color": "00ffffff", "width": 58, "height": 56 },
+				"aura_boost64": { "path": "aura_boost16", "color": "00ffffff", "width": 58, "height": 56 },
+				"aura_boost65": { "path": "aura_boost17", "color": "00ffffff", "width": 58, "height": 56 },
+				"aura_boost66": { "path": "aura_boost18", "color": "00ffffff", "width": 58, "height": 56 },
+				"aura_boost67": { "path": "aura_boost19", "color": "00ffffff", "width": 58, "height": 56 },
+				"aura_boost68": { "path": "aura_boost20", "color": "00ffffff", "width": 58, "height": 56 },
+				"aura_boost69": { "path": "aura_boost21", "color": "00ffffff", "width": 58, "height": 56 },
+				"aura_boost70": { "path": "aura_boost22", "color": "00ffffff", "width": 58, "height": 56 },
+				"aura_boost71": { "path": "aura_boost23", "color": "00ffffff", "width": 58, "height": 56 },
+				"aura_boost72": { "path": "aura_boost24", "color": "00ffffff", "width": 58, "height": 56 }
+			}
+		}
+	}
+],
+"animations": {
+	"effect_aura1": {
+		"slots": {
+			"effect": {
+				"attachment": [
+					{ "name": "aura_boost1" },
+					{ "time": 0.0333, "name": "aura_boost2" },
+					{ "time": 0.0667, "name": "aura_boost3" },
+					{ "time": 0.1, "name": "aura_boost4" },
+					{ "time": 0.1333, "name": "aura_boost5" },
+					{ "time": 0.1667, "name": "aura_boost6" },
+					{ "time": 0.2, "name": "aura_boost7" },
+					{ "time": 0.2333, "name": "aura_boost8" },
+					{ "time": 0.2667, "name": "aura_boost9" },
+					{ "time": 0.3, "name": "aura_boost10" },
+					{ "time": 0.3333, "name": "aura_boost11" },
+					{ "time": 0.3667, "name": "aura_boost12" },
+					{ "time": 0.4, "name": "aura_boost13" },
+					{ "time": 0.4333, "name": "aura_boost14" },
+					{ "time": 0.4667, "name": "aura_boost15" },
+					{ "time": 0.5, "name": "aura_boost16" },
+					{ "time": 0.5333, "name": "aura_boost17" },
+					{ "time": 0.5667, "name": "aura_boost18" },
+					{ "time": 0.6, "name": "aura_boost19" },
+					{ "time": 0.6333, "name": "aura_boost20" },
+					{ "time": 0.6667, "name": "aura_boost21" },
+					{ "time": 0.7, "name": "aura_boost22" },
+					{ "time": 0.7333, "name": "aura_boost23" },
+					{ "time": 0.7667, "name": "aura_boost24" }
+				]
+			}
+		},
+		"bones": {
+			"root": {
+				"rotate": [
+					{ "curve": "stepped" },
+					{ "time": 0.8 }
+				],
+				"translate": [
+					{ "curve": "stepped" },
+					{ "time": 0.8 }
+				]
+			},
+			"effect": {
+				"rotate": [
+					{ "curve": "stepped" },
+					{ "time": 0.8 }
+				],
+				"translate": [
+					{ "curve": "stepped" },
+					{ "time": 0.8 }
+				]
+			}
+		}
+	},
+	"effect_aura2": {
+		"slots": {
+			"effect": {
+				"attachment": [
+					{ "name": "aura_boost25" },
+					{ "time": 0.0333, "name": "aura_boost26" },
+					{ "time": 0.0667, "name": "aura_boost27" },
+					{ "time": 0.1, "name": "aura_boost28" },
+					{ "time": 0.1333, "name": "aura_boost29" },
+					{ "time": 0.1667, "name": "aura_boost30" },
+					{ "time": 0.2, "name": "aura_boost31" },
+					{ "time": 0.2333, "name": "aura_boost32" },
+					{ "time": 0.2667, "name": "aura_boost33" },
+					{ "time": 0.3, "name": "aura_boost34" },
+					{ "time": 0.3333, "name": "aura_boost35" },
+					{ "time": 0.3667, "name": "aura_boost36" },
+					{ "time": 0.4, "name": "aura_boost37" },
+					{ "time": 0.4333, "name": "aura_boost38" },
+					{ "time": 0.4667, "name": "aura_boost39" },
+					{ "time": 0.5, "name": "aura_boost40" },
+					{ "time": 0.5333, "name": "aura_boost41" },
+					{ "time": 0.5667, "name": "aura_boost42" },
+					{ "time": 0.6, "name": "aura_boost43" },
+					{ "time": 0.6333, "name": "aura_boost44" },
+					{ "time": 0.6667, "name": "aura_boost45" },
+					{ "time": 0.7, "name": "aura_boost46" },
+					{ "time": 0.7333, "name": "aura_boost47" },
+					{ "time": 0.7667, "name": "aura_boost48" }
+				]
+			}
+		},
+		"bones": {
+			"root": {
+				"rotate": [
+					{ "curve": "stepped" },
+					{ "time": 0.8 }
+				],
+				"translate": [
+					{ "curve": "stepped" },
+					{ "time": 0.8 }
+				]
+			},
+			"effect": {
+				"rotate": [
+					{ "curve": "stepped" },
+					{ "time": 0.8 }
+				],
+				"translate": [
+					{ "curve": "stepped" },
+					{ "time": 0.8 }
+				]
+			}
+		}
+	},
+	"effect_aura3": {
+		"slots": {
+			"effect": {
+				"attachment": [
+					{ "name": "aura_boost49" },
+					{ "time": 0.0333, "name": "aura_boost50" },
+					{ "time": 0.0667, "name": "aura_boost51" },
+					{ "time": 0.1, "name": "aura_boost52" },
+					{ "time": 0.1333, "name": "aura_boost53" },
+					{ "time": 0.1667, "name": "aura_boost54" },
+					{ "time": 0.2, "name": "aura_boost55" },
+					{ "time": 0.2333, "name": "aura_boost56" },
+					{ "time": 0.2667, "name": "aura_boost57" },
+					{ "time": 0.3, "name": "aura_boost58" },
+					{ "time": 0.3333, "name": "aura_boost59" },
+					{ "time": 0.3667, "name": "aura_boost60" },
+					{ "time": 0.4, "name": "aura_boost61" },
+					{ "time": 0.4333, "name": "aura_boost62" },
+					{ "time": 0.4667, "name": "aura_boost63" },
+					{ "time": 0.5, "name": "aura_boost64" },
+					{ "time": 0.5333, "name": "aura_boost65" },
+					{ "time": 0.5667, "name": "aura_boost66" },
+					{ "time": 0.6, "name": "aura_boost67" },
+					{ "time": 0.6333, "name": "aura_boost68" },
+					{ "time": 0.6667, "name": "aura_boost69" },
+					{ "time": 0.7, "name": "aura_boost70" },
+					{ "time": 0.7333, "name": "aura_boost71" },
+					{ "time": 0.7667, "name": "aura_boost72" }
+				]
+			}
+		},
+		"bones": {
+			"root": {
+				"rotate": [
+					{ "curve": "stepped" },
+					{ "time": 0.8 }
+				],
+				"translate": [
+					{ "curve": "stepped" },
+					{ "time": 0.8 }
+				]
+			},
+			"effect": {
+				"rotate": [
+					{ "curve": "stepped" },
+					{ "time": 0.8 }
+				],
+				"translate": [
+					{ "curve": "stepped" },
+					{ "time": 0.8 }
+				]
+			}
+		}
+	}
+}
+}

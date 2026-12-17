@@ -1,0 +1,184 @@
+{
+"skeleton": {
+	"hash": "DnC5qCdUZr4",
+	"spine": "4.2.43",
+	"x": -9.01,
+	"y": -36.91,
+	"width": 99.93,
+	"height": 58.85,
+	"images": "./images/",
+	"audio": "D:/work/monkey_mart/Spine"
+},
+"bones": [
+	{ "name": "root" },
+	{ "name": "rotation", "parent": "root", "length": 50, "color": "f300ffff" },
+	{ "name": "bone_arm_right", "parent": "rotation", "length": 40, "color": "fff600ff" },
+	{
+		"name": "bone_body",
+		"parent": "bone_arm_right",
+		"length": 20,
+		"rotation": 0.34,
+		"x": 40.5,
+		"y": -0.04,
+		"color": "ff0000ff"
+	},
+	{
+		"name": "bone_leg_left",
+		"parent": "bone_body",
+		"length": 25,
+		"rotation": 0.34,
+		"x": 25.07,
+		"y": -15.38,
+		"color": "17ff00ff"
+	},
+	{
+		"name": "bone_leg_right",
+		"parent": "bone_body",
+		"length": 25,
+		"rotation": 0.29,
+		"x": 22.81,
+		"y": 0.57,
+		"color": "0022ffff"
+	},
+	{
+		"name": "bone_arm_left",
+		"parent": "bone_body",
+		"length": 25,
+		"rotation": 0.24,
+		"x": 3.7,
+		"y": -17.77,
+		"color": "ff00e1ff"
+	},
+	{
+		"name": "bone_head",
+		"parent": "bone_body",
+		"length": 40,
+		"rotation": 180.68,
+		"x": -3.36,
+		"y": -7.22,
+		"color": "ffae00ff"
+	},
+	{ "name": "target", "parent": "root", "x": 50, "color": "ff3f00ff", "icon": "ik" }
+],
+"slots": [
+	{ "name": "bone_leg_right", "bone": "bone_leg_right", "attachment": "leg_punch" },
+	{ "name": "bone_body", "bone": "bone_body", "attachment": "body_punch" },
+	{ "name": "bone_leg_left", "bone": "bone_leg_left", "attachment": "leg_punch" },
+	{ "name": "bone_arm_left", "bone": "bone_arm_left", "attachment": "hand_punch" },
+	{ "name": "bone_head", "bone": "bone_head", "attachment": "head_punch" },
+	{ "name": "bone_arm_right", "bone": "bone_arm_right", "attachment": "hand_punch" }
+],
+"ik": [
+	{
+		"name": "target",
+		"bones": [ "rotation" ],
+		"target": "target"
+	}
+],
+"physics": [
+	{
+		"name": "bone_arm_left",
+		"order": 5,
+		"bone": "bone_arm_left",
+		"rotate": 1,
+		"inertia": 0.5,
+		"strength": 57.7,
+		"damping": 0.85,
+		"gravity": 87.5
+	},
+	{
+		"name": "bone_arm_right",
+		"order": 1,
+		"bone": "bone_arm_right",
+		"rotate": 1,
+		"inertia": 0.5,
+		"strength": 55.1,
+		"damping": 0.85,
+		"gravity": 100
+	},
+	{
+		"name": "bone_body",
+		"order": 2,
+		"bone": "bone_body",
+		"rotate": 1,
+		"inertia": 0.5,
+		"strength": 102.3,
+		"damping": 0.85,
+		"gravity": -100
+	},
+	{
+		"name": "bone_head",
+		"order": 6,
+		"bone": "bone_head",
+		"rotate": 1,
+		"inertia": 0.5,
+		"strength": 61,
+		"damping": 0.85,
+		"gravity": 67.9
+	},
+	{
+		"name": "bone_leg_left",
+		"order": 3,
+		"bone": "bone_leg_left",
+		"rotate": 1,
+		"inertia": 0.5,
+		"strength": 72.1,
+		"damping": 0.85,
+		"gravity": -68.5
+	},
+	{
+		"name": "bone_leg_right",
+		"order": 4,
+		"bone": "bone_leg_right",
+		"rotate": 1,
+		"inertia": 0.5,
+		"strength": 63.6,
+		"damping": 0.85,
+		"gravity": 34.4
+	}
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"bone_arm_left": {
+				"hand_punch": {
+					"x": 13.04,
+					"y": 0.66,
+					"scaleX": -1,
+					"scaleY": 0.85,
+					"rotation": 95,
+					"width": 15,
+					"height": 39
+				}
+			},
+			"bone_arm_right": {
+				"hand_punch": {
+					"x": 19.59,
+					"y": 0.97,
+					"scaleX": -1,
+					"scaleY": 1.2,
+					"rotation": -89.28,
+					"width": 15,
+					"height": 39
+				}
+			},
+			"bone_body": {
+				"body_punch": { "x": 11, "y": -8.65, "rotation": 90, "width": 32, "height": 34 }
+			},
+			"bone_head": {
+				"head_punch": { "x": 21.69, "y": -0.18, "rotation": -90, "width": 58, "height": 48 }
+			},
+			"bone_leg_left": {
+				"leg_punch": { "x": 11.64, "y": -0.97, "scaleX": -1, "rotation": 90, "width": 16, "height": 27 }
+			},
+			"bone_leg_right": {
+				"leg_punch": { "x": 11.99, "y": 1.6, "rotation": 90, "width": 16, "height": 27 }
+			}
+		}
+	}
+],
+"animations": {
+	"idle": {}
+}
+}

@@ -1,0 +1,48 @@
+.class Lcom/mbridge/msdk/playercommon/exoplayer2/extractor/ts/TsExtractor$1;
+.super Ljava/lang/Object;
+.source "TsExtractor.java"
+
+# interfaces
+.implements Lcom/mbridge/msdk/playercommon/exoplayer2/extractor/ExtractorsFactory;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/mbridge/msdk/playercommon/exoplayer2/extractor/ts/TsExtractor;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# direct methods
+.method constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public createExtractors()[Lcom/mbridge/msdk/playercommon/exoplayer2/extractor/Extractor;
+    .locals 2
+
+    const/4 p0, 0x1
+
+    .line 1
+    new-array p0, p0, [Lcom/mbridge/msdk/playercommon/exoplayer2/extractor/Extractor;
+
+    new-instance v0, Lcom/mbridge/msdk/playercommon/exoplayer2/extractor/ts/TsExtractor;
+
+    invoke-direct {v0}, Lcom/mbridge/msdk/playercommon/exoplayer2/extractor/ts/TsExtractor;-><init>()V
+
+    const/4 v1, 0x0
+
+    aput-object v0, p0, v1
+
+    return-object p0
+.end method
